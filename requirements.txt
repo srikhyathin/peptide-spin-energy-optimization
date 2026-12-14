@@ -1,0 +1,6 @@
+# Runtime (versions the results were produced with)
+numpy==2.5.4
+matplotlib==3.11.2
+
+# Optional: run the test suite with pytest
+# pytest==9.2.0

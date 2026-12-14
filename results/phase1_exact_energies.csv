@@ -1,0 +1,10 @@
+input,padded,E_exact,sigma,hydro_avg,published_hydro_avg,stability
+A / AA,AAAAA,-6.748,-----,1.8,1.8,Moderate
+V,VAAAA,-9.364,-----,2.28,2.28,Moderate
+LW,LWAAA,-9.824,-+---,1.66,1.66,Moderate
+DE,DEAAA,-11.424,++---,-0.32,-0.32,High
+IV,IVAAA,-12.847,-----,2.82,2.82,High
+FF,FFAAA,-9.068,-----,2.2,2.2,Moderate
+GG,GGAAA,-5.224,++---,0.92,0.92,Moderate
+KHYA,KHYAA,-10.862,+++--,-0.96,-0.96,High
+WFPEF,WFPEF,-12.3,+-++-,-0.08,-0.08,High

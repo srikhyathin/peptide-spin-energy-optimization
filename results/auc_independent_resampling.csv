@@ -1,0 +1,9 @@
+method,n,n_amyloid,AUC,CI_low,CI_high
+AGGRESCAN Na4vSS,1399,507,0.8475,0.8262,0.868
+PASTA parallel,1399,507,0.847,0.8263,0.867
+fixed burial model (out-of-fold),1399,507,0.8281,0.8063,0.8489
+mean KD hydropathy,1399,507,0.8133,0.7907,0.8355
+PASTA antiparallel,1399,507,0.7846,0.7617,0.808
+WALTZ,1399,507,0.7268,0.7005,0.7531
+"paper's Hamiltonian, -E*",1399,507,0.7265,0.699,0.7535
+TANGO,1399,507,0.6392,0.6184,0.6603
