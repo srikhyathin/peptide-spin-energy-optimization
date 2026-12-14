@@ -2,7 +2,7 @@
 
 A classical, CPU-only framework for ranking peptides by aggregation risk with a cheap Ising-type spin model, together with an **exact linear-time solver**, matched-budget stochastic baselines, a two-chain interface model, and an external benchmark on WALTZ-DB.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Python](https://img.shields.io/badge/tested%20on%20python-3.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![CPU only](https://img.shields.io/badge/hardware-CPU%20only-lightgrey)
 ![Tests](https://img.shields.io/badge/tests-11%20passing-brightgreen)
@@ -91,7 +91,7 @@ docs/                       documentation images
 
 ## Installation
 
-Python 3.10 or newer (tested on 3.12). No GPU is required.
+Tested on Python 3.12. No GPU is required.
 
 ```bash
 git clone https://github.com/srikhyathin/peptide-spin-energy-optimization.git
@@ -157,7 +157,7 @@ Seeds are fixed in the scripts. Everything runs on a laptop CPU; the bootstrap a
 - On WALTZ-DB it does not outperform AGGRESCAN or PASTA.
 - The dimer interaction is sign-constrained by construction, so a negative interaction energy is an assumption of the model, not evidence of binding.
 - Validation is on hexapeptides; natural-length results are illustrative and not experimentally validated here.
-- AGGRESCAN scale values were taken from the AGGRESCAN3D reference implementation, not from the original publication's tables.
+- The AGGRESCAN a3v propensity scale is not tabulated in the original AGGRESCAN paper; the values used here come from the AGGRESCAN3D reference implementation (Zambrano et al., 2015), which uses the same scale.
 
 ## Data and licences
 
@@ -174,6 +174,7 @@ Seeds are fixed in the scripts. Everything runs on a laptop CPU; the bootstrap a
 - Maurer-Stroh, S. et al. Exploring the sequence determinants of amyloid structure using position-specific scoring matrices. *Nat. Methods* 7, 237–242 (2010). (WALTZ)
 - Trovato, A., Seno, F. & Tosatto, S. C. E. The PASTA server for protein aggregation prediction. *Protein Eng. Des. Sel.* 20, 521–523 (2007).
 - Hukushima, K. & Nemoto, K. Exchange Monte Carlo method and application to spin glass simulations. *J. Phys. Soc. Jpn.* 65, 1604–1608 (1996).
+- Zambrano, R. et al. AGGRESCAN3D (A3D): server for prediction of aggregation properties of protein structures. *Nucleic Acids Res.* 43, W306–W313 (2015).
 - The UniProt Consortium. UniProt: the Universal Protein Knowledgebase. *Nucleic Acids Res.*
 
 ## License
